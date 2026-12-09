@@ -9,23 +9,23 @@ from matplotlib.ticker import FuncFormatter
 from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
 
-# Pure white newsroom palette (zero AI cream/rust clichés)
+# Pure white unslopped palette (quiet graphite neutrals + single crimson signal)
 PAPER = "#FFFFFF"
-INK = "#111827"
-NAVY = "#0B4F6C"
-MUTED = "#4B5563"
-RUST = "#C8102E"      # Crisp editorial crimson (kept as RUST for downstream compatibility)
-GRID = "#E5E7EB"
-HAIR = "#D1D5DB"
-SHADE = "#F3F4F6"
-GAP_BG = "#FCE8EC"
+INK = "#18181B"
+NAVY = "#18181B"
+MUTED = "#52525B"
+RUST = "#B91C1C"
+GRID = "#E4E4E7"
+HAIR = "#D4D4D8"
+SHADE = "#F4F4F5"
+GAP_BG = "#FFFFFF"
 BANK = "#94A3B8"
 
-SERIF = "Segoe UI"
+SERIF = "Georgia"
 SANS = "Segoe UI"
-NUM = "Segoe UI"
-SOURCE = "Source: Meralco 2025 published rate schedules & NASA POWER hourly irradiance (14.60°N, 120.98°E)."
-IDENTITY = "github.com/Matt-xyl/benta-ba-ang-solar"
+NUM = "Consolas"
+SOURCE = "Meralco 2025 residential rate schedules and NASA POWER Manila hourly irradiance."
+IDENTITY = ""
 
 
 def style(paper=PAPER):
@@ -59,9 +59,8 @@ def rule(f, x, y, to, fg=HAIR, lw=0.75):
 
 
 def top_tag(f, x=0.075, y=0.965, to=0.925):
-    """Crisp Economist/NYT editorial header accent: thin full hairline + short crimson bar."""
-    rule(f, x, y, to, fg=INK, lw=0.9)
-    f.add_artist(Rectangle((x, y - 0.011), 0.055, 0.011, transform=f.transFigure, facecolor=RUST, edgecolor="none"))
+    """Intentionally empty: craft-floor bans eyebrows/kickers above headings."""
+    return None
 
 
 def tx(f, x, y, s, *, size=10, color=INK, font=SANS, weight="normal", align="left", **opts):
@@ -228,16 +227,13 @@ def bank_chart(f, box, z):
 def plate(title, sub):
     f = plt.figure(figsize=(11.5, 7.2))
     f.patch.set_facecolor(PAPER)
-    top_tag(f, 0.075, 0.955, 0.925)
-    tx(f, 0.075, 0.922, title, size=22, font=SANS, weight="bold", color=INK)
-    tx(f, 0.075, 0.855, sub, size=10.5, color=MUTED)
+    tx(f, 0.075, 0.935, title, size=22, font=SERIF, weight="normal", color=INK)
+    tx(f, 0.075, 0.865, sub, size=10.5, color=MUTED)
     return f
 
 
 def plate_note(f, line):
-    rule(f, 0.075, 0.108, 0.925, fg=HAIR, lw=0.75)
-    tx(f, 0.075, 0.088, line, size=8.4, color=MUTED)
-    tx(f, 0.925, 0.088, IDENTITY, size=8.4, color=MUTED, align="right")
+    tx(f, 0.075, 0.065, line, size=8.4, color=MUTED)
 
 
 def save(f, out, n, pdf=None):
