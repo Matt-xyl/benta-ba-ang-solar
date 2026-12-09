@@ -1,0 +1,62 @@
+{
+  "name": "Full year / 80 and 650 kWh alternating / 4 kWp / published precision incl Jul + Sep",
+  "kwp": "4",
+  "pr": "0.8",
+  "ac_kw": "4",
+  "load_cap_kw": "4",
+  "municipal_rate": "0.005",
+  "mode": "fine",
+  "strict_tariff": false,
+  "opening_credit_php": "0",
+  "grid_kwh": "0.001",
+  "months": [
+    {
+      "period": "2025-01",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-02",
+      "load_kwh": "650"
+    },
+    {
+      "period": "2025-03",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-04",
+      "load_kwh": "650"
+    },
+    {
+      "period": "2025-05",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-06",
+      "load_kwh": "650"
+    },
+    {
+      "period": "2025-07",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-08",
+      "load_kwh": "650"
+    },
+    {
+      "period": "2025-09",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-10",
+      "load_kwh": "650"
+    },
+    {
+      "period": "2025-11",
+      "load_kwh": "80"
+    },
+    {
+      "period": "2025-12",
+      "load_kwh": "650"
+    }
+  ]
+}

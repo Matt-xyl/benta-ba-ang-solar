@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+dist/
+my_results/
+my_figures/
+*.pdf-cache/
+private-cache/
+/tools/source_audit/fetch.json
+/tools/source_audit/source-audit.json
+/tools/source_audit/2025-*.txt

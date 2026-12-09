@@ -1,0 +1,346 @@
+{
+  "checks": [
+    {
+      "check": "Meralco PDF file hashes",
+      "passed": 36,
+      "total": 36,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "NASA raw response hash",
+      "passed": 0,
+      "total": 1,
+      "status": "exception",
+      "detail": [
+        "nasa_manila_2025.csv.raw"
+      ]
+    },
+    {
+      "check": "DOE raw response hashes",
+      "passed": 2,
+      "total": 2,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Normalized input file hashes",
+      "passed": 3,
+      "total": 3,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "NASA series metadata",
+      "passed": 4,
+      "total": 4,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "NASA local hour and irradiance pairs",
+      "passed": 8760,
+      "total": 8760,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "NASA local row count",
+      "passed": 1,
+      "total": 1,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "doe_meralco_residential.csv date/value/missingness",
+      "passed": 108,
+      "total": 108,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "DOE series lengths",
+      "passed": 2,
+      "total": 2,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "doe_meralco_generation.csv date/value/missingness",
+      "passed": 108,
+      "total": 108,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Band-constant tariff columns",
+      "passed": 36,
+      "total": 36,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Normalized Meralco tariff cells",
+      "passed": 300,
+      "total": 300,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Ordinary-bill table cells",
+      "passed": 180,
+      "total": 180,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Nominal ordinary bills all months",
+      "passed": 158,
+      "total": 180,
+      "status": "exception",
+      "detail": [
+        "(('2025-07', 300), '388583/100', '77717/20')",
+        "(('2025-07', 400), '132623/25', '530493/100')",
+        "(('2025-07', 500), '345611/50', '691223/100')",
+        "(('2025-07', 600), '414493/50', '828987/100')",
+        "(('2025-07', 700), '967249/100', '19345/2')"
+      ]
+    },
+    {
+      "check": "Nominal ordinary bills Jan-Jun",
+      "passed": 90,
+      "total": 90,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Source precision sensitivity envelopes",
+      "passed": 180,
+      "total": 180,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Nominal ordinary bills Jul-Dec",
+      "passed": 68,
+      "total": 90,
+      "status": "exception",
+      "detail": [
+        "(('2025-07', 300), '388583/100', '77717/20')",
+        "(('2025-07', 400), '132623/25', '530493/100')",
+        "(('2025-07', 500), '345611/50', '691223/100')",
+        "(('2025-07', 600), '414493/50', '828987/100')",
+        "(('2025-07', 700), '967249/100', '19345/2')"
+      ]
+    },
+    {
+      "check": "Monthly export fields",
+      "passed": 144,
+      "total": 144,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Continuous chronological ledger fields",
+      "passed": 432,
+      "total": 432,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Annual aggregate fields",
+      "passed": 32,
+      "total": 32,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Annual system-loss sensitivities",
+      "passed": 2,
+      "total": 2,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "April membership checks",
+      "passed": 5,
+      "total": 5,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Research result metadata counts",
+      "passed": 3,
+      "total": 3,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Hourly witness rows: all 8 fields",
+      "passed": 17520,
+      "total": 17520,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Whole witness: physical feasibility and exact optimum",
+      "passed": 24,
+      "total": 24,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Discrete export scenario label",
+      "passed": 2,
+      "total": 2,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Discrete input metadata and state counts",
+      "passed": 65,
+      "total": 65,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Discrete exact 3000-peso membership",
+      "passed": 1,
+      "total": 1,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Posted optimum witness vs full enumeration",
+      "passed": 26,
+      "total": 26,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Vector posted baseline vs exact Fraction",
+      "passed": 13,
+      "total": 13,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Discrete exact chronological ledger fields",
+      "passed": 234,
+      "total": 234,
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "check": "Discrete aggregate fields",
+      "passed": 20,
+      "total": 20,
+      "status": "pass",
+      "detail": []
+    }
+  ],
+  "invoice_months": {
+    "2025-01": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-02": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-03": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-04": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-05": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-06": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-07": {
+      "exact": 4,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.10",
+      "max_abs_system_loss_residual_php": "0.09"
+    },
+    "2025-08": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-09": {
+      "exact": 4,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.09",
+      "max_abs_system_loss_residual_php": "0.08"
+    },
+    "2025-10": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-11": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    },
+    "2025-12": {
+      "exact": 15,
+      "n": 15,
+      "max_abs_invoice_residual_php": "0.00",
+      "max_abs_system_loss_residual_php": "0.00"
+    }
+  },
+  "april": {
+    "generation_kWh": "326.472992",
+    "gross_bill_php": "6389.53",
+    "min_php": "2541.72",
+    "max_php": "4772.58",
+    "left_limit_php": "2859.68",
+    "left_limit_exact": "3574597194271/1250000000",
+    "at_boundary_php": "3089.36",
+    "at_boundary_exact": "3861697194271/1250000000",
+    "cliff_jump_php": "229.68",
+    "3000_attainable": false,
+    "flat_hourly_saving_php": "3972.25",
+    "flat_subhourly_saving_php": [
+      "2541.72",
+      "3972.25"
+    ]
+  },
+  "verdict": "Conditional historical research computation: complete for specified cases. Universal centavo billing: no. Public distribution: on hold pending source-rights review, release packaging, and owner approval.",
+  "limitations": [
+    "2025 public utility examples only. No individual bill nor actual PV system was validated.",
+    "22 ordinary invoices miss nominal centavo totals; source rounding sensitivity is an assumption, not recovered unpublished rates.",
+    "NASA hourly GHI is a gridded irradiance estimate, not rooftop AC generation; no subhourly measured shapes.",
+    "Sharp sets are conditional on stated PV/load caps, absence of batteries, eligible charges, continuing account, municipal tax, timing and accounting conventions.",
+    "NASA transport hash differs; two fresh requests differed only in timings; original raw body is unavailable for byte-by-byte attribution.",
+    "This audit verifies quantitative values, not elapsed execution metadata, software authorship, open-source license clearance, real household bills, or market value."
+  ],
+  "exhaustive_grid_states": {
+    "metered_april.json": 326473,
+    "metered_ledger_stress.json": 3374242
+  }
+}

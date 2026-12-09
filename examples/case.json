@@ -1,0 +1,19 @@
+{
+  "name": "April / 450 kWh / 2 kWp / known ordinary-bill benchmark",
+  "kwp": "2",
+  "pr": "0.8",
+  "ac_kw": "2",
+  "load_cap_kw": "4",
+  "municipal_rate": "0.005",
+  "mode": "fine",
+  "strict_tariff": true,
+  "opening_credit_php": "0",
+  "grid_kwh": "0.001",
+  "months": [
+    {
+      "period": "2025-04",
+      "load_kwh": "450",
+      "ineligible_php": "0"
+    }
+  ]
+}

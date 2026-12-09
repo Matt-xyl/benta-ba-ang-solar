@@ -1,0 +1,6 @@
+* text=auto
+data/*.csv -text
+data/*.json -text
+artifacts/*.csv -text
+*.png binary
+*.pdf binary

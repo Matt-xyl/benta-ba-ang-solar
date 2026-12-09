@@ -1,0 +1,72 @@
+{
+  "scenario": "April / 450 kWh / 2 kWp / known ordinary-bill benchmark",
+  "model": "exact finite self-use lattice, posted bill/credit rounded independently",
+  "scope": "QE social subsidies on gross consumption. Ineligible floor as supplied; no obligation/payout for unused credits at horizon end. No private invoice calibrated.",
+  "hours_and_bounds": {
+    "2025-04": {
+      "ghi_hours": 720,
+      "self_use_interval_kWh": [
+        "0",
+        "10202281/31250"
+      ],
+      "potential_pv_kWh": "10202281/31250",
+      "source_precision_flag": false
+    }
+  },
+  "grid_kWh": "0.001",
+  "minimum_savings": {
+    "saving_exact_PHP": "63543/25",
+    "saving_PHP": "2541.72",
+    "attained": true,
+    "cash_bound_exact_PHP": "384781/100",
+    "witness_cash_PHP": "3847.81",
+    "witness_self_use_kWh": [
+      "0"
+    ],
+    "chronological_ledger_PHP": [
+      {
+        "month": "2025-04",
+        "opening": "0",
+        "gross_import": "638953/100",
+        "eligible": "638953/100",
+        "ineligible": "0",
+        "export_credit": "63543/25",
+        "used": "63543/25",
+        "cash_due": "384781/100",
+        "closing": "0"
+      }
+    ]
+  },
+  "maximum_savings": {
+    "saving_exact_PHP": "477257/100",
+    "saving_PHP": "4772.57",
+    "attained": true,
+    "cash_bound_exact_PHP": "40424/25",
+    "witness_cash_PHP": "1616.96",
+    "witness_self_use_kWh": [
+      "326471/1000"
+    ],
+    "chronological_ledger_PHP": [
+      {
+        "month": "2025-04",
+        "opening": "0",
+        "gross_import": "80849/50",
+        "eligible": "80849/50",
+        "ineligible": "0",
+        "export_credit": "1/50",
+        "used": "1/50",
+        "cash_due": "40424/25",
+        "closing": "0"
+      }
+    ]
+  },
+  "optimization_certificate": {
+    "admissible_monthly_lattice_counts": [
+      326473
+    ],
+    "actual_distinct_states_evaluated": [
+      150
+    ],
+    "pruning": "per-affine-band; posted net error <= PHP 0.04; inspect all states within PHP 0.10 of each band endpoint raw optimum"
+  }
+}

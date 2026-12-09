@@ -1,0 +1,457 @@
+{
+  "scenario": "Full year / 80 and 650 kWh alternating / 4 kWp / published precision incl Jul + Sep",
+  "model": "exact finite self-use lattice, posted bill/credit rounded independently",
+  "scope": "QE social subsidies on gross consumption. Ineligible floor as supplied; no obligation/payout for unused credits at horizon end. No private invoice calibrated.",
+  "hours_and_bounds": {
+    "2025-01": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "13717631/31250",
+      "source_precision_flag": false
+    },
+    "2025-02": {
+      "ghi_hours": 672,
+      "self_use_interval_kWh": [
+        "0",
+        "6723782/15625"
+      ],
+      "potential_pv_kWh": "6723782/15625",
+      "source_precision_flag": false
+    },
+    "2025-03": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "18317457/31250",
+      "source_precision_flag": false
+    },
+    "2025-04": {
+      "ghi_hours": 720,
+      "self_use_interval_kWh": [
+        "0",
+        "650"
+      ],
+      "potential_pv_kWh": "10202281/15625",
+      "source_precision_flag": false
+    },
+    "2025-05": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "19059891/31250",
+      "source_precision_flag": false
+    },
+    "2025-06": {
+      "ghi_hours": 720,
+      "self_use_interval_kWh": [
+        "0",
+        "14340531/31250"
+      ],
+      "potential_pv_kWh": "14340531/31250",
+      "source_precision_flag": false
+    },
+    "2025-07": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "10568503/31250",
+      "source_precision_flag": true
+    },
+    "2025-08": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "307896/625"
+      ],
+      "potential_pv_kWh": "307896/625",
+      "source_precision_flag": false
+    },
+    "2025-09": {
+      "ghi_hours": 720,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "2395761/6250",
+      "source_precision_flag": true
+    },
+    "2025-10": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "13881971/31250"
+      ],
+      "potential_pv_kWh": "13881971/31250",
+      "source_precision_flag": false
+    },
+    "2025-11": {
+      "ghi_hours": 720,
+      "self_use_interval_kWh": [
+        "0",
+        "80"
+      ],
+      "potential_pv_kWh": "12043961/31250",
+      "source_precision_flag": false
+    },
+    "2025-12": {
+      "ghi_hours": 744,
+      "self_use_interval_kWh": [
+        "0",
+        "6533692/15625"
+      ],
+      "potential_pv_kWh": "6533692/15625",
+      "source_precision_flag": false
+    }
+  },
+  "grid_kWh": "0.001",
+  "minimum_savings": {
+    "saving_exact_PHP": "1045897/25",
+    "saving_PHP": "41835.88",
+    "attained": true,
+    "cash_bound_exact_PHP": "941977/50",
+    "witness_cash_PHP": "18839.54",
+    "witness_self_use_kWh": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "chronological_ledger_PHP": [
+      {
+        "month": "2025-01",
+        "opening": "0",
+        "gross_import": "95797/100",
+        "eligible": "95797/100",
+        "ineligible": "0",
+        "export_credit": "74997/25",
+        "used": "95797/100",
+        "cash_due": "0",
+        "closing": "204191/100"
+      },
+      {
+        "month": "2025-02",
+        "opening": "204191/100",
+        "gross_import": "171547/20",
+        "eligible": "171547/20",
+        "ineligible": "0",
+        "export_credit": "310847/100",
+        "used": "257519/50",
+        "cash_due": "342697/100",
+        "closing": "0"
+      },
+      {
+        "month": "2025-03",
+        "opening": "0",
+        "gross_import": "24941/25",
+        "eligible": "24941/25",
+        "ineligible": "0",
+        "export_credit": "413383/100",
+        "used": "24941/25",
+        "cash_due": "0",
+        "closing": "313619/100"
+      },
+      {
+        "month": "2025-04",
+        "opening": "313619/100",
+        "gross_import": "921863/100",
+        "eligible": "921863/100",
+        "ineligible": "0",
+        "export_credit": "101669/20",
+        "used": "205491/25",
+        "cash_due": "99899/100",
+        "closing": "0"
+      },
+      {
+        "month": "2025-05",
+        "opening": "0",
+        "gross_import": "99547/100",
+        "eligible": "99547/100",
+        "ineligible": "0",
+        "export_credit": "440299/100",
+        "used": "99547/100",
+        "cash_due": "0",
+        "closing": "85188/25"
+      },
+      {
+        "month": "2025-06",
+        "opening": "85188/25",
+        "gross_import": "433061/50",
+        "eligible": "433061/50",
+        "ineligible": "0",
+        "export_credit": "162119/50",
+        "used": "66499/10",
+        "cash_due": "50283/25",
+        "closing": "0"
+      },
+      {
+        "month": "2025-07",
+        "opening": "0",
+        "gross_import": "25648/25",
+        "eligible": "25648/25",
+        "ineligible": "0",
+        "export_credit": "125909/50",
+        "used": "25648/25",
+        "cash_due": "0",
+        "closing": "74613/50"
+      },
+      {
+        "month": "2025-08",
+        "opening": "74613/50",
+        "gross_import": "234651/25",
+        "eligible": "234651/25",
+        "ineligible": "0",
+        "export_credit": "384727/100",
+        "used": "533953/100",
+        "cash_due": "404651/100",
+        "closing": "0"
+      },
+      {
+        "month": "2025-09",
+        "opening": "0",
+        "gross_import": "26531/25",
+        "eligible": "26531/25",
+        "ineligible": "0",
+        "export_credit": "72512/25",
+        "used": "26531/25",
+        "cash_due": "0",
+        "closing": "45981/25"
+      },
+      {
+        "month": "2025-10",
+        "opening": "45981/25",
+        "gross_import": "941713/100",
+        "eligible": "941713/100",
+        "ineligible": "0",
+        "export_credit": "86548/25",
+        "used": "132529/25",
+        "cash_due": "411597/100",
+        "closing": "0"
+      },
+      {
+        "month": "2025-11",
+        "opening": "0",
+        "gross_import": "54603/50",
+        "eligible": "54603/50",
+        "ineligible": "0",
+        "export_credit": "296147/100",
+        "used": "54603/50",
+        "cash_due": "0",
+        "closing": "186941/100"
+      },
+      {
+        "month": "2025-12",
+        "opening": "186941/100",
+        "gross_import": "37139/4",
+        "eligible": "37139/4",
+        "ineligible": "0",
+        "export_credit": "79389/25",
+        "used": "504497/100",
+        "cash_due": "211989/50",
+        "closing": "0"
+      }
+    ]
+  },
+  "maximum_savings": {
+    "saving_exact_PHP": "1509694/25",
+    "saving_PHP": "60387.76",
+    "attained": true,
+    "cash_bound_exact_PHP": "14383/50",
+    "witness_cash_PHP": "287.66",
+    "witness_self_use_kWh": [
+      "80",
+      "430321/1000",
+      "80",
+      "650",
+      "80",
+      "57362/125",
+      "79999/1000",
+      "492633/1000",
+      "79999/1000",
+      "444223/1000",
+      "80",
+      "83631/200"
+    ],
+    "chronological_ledger_PHP": [
+      {
+        "month": "2025-01",
+        "opening": "0",
+        "gross_import": "2413/100",
+        "eligible": "2413/100",
+        "ineligible": "0",
+        "export_credit": "61329/25",
+        "used": "2413/100",
+        "cash_due": "0",
+        "closing": "242903/100"
+      },
+      {
+        "month": "2025-02",
+        "opening": "242903/100",
+        "gross_import": "27167/10",
+        "eligible": "27167/10",
+        "ineligible": "0",
+        "export_credit": "1/100",
+        "used": "60726/25",
+        "cash_due": "14383/50",
+        "closing": "0"
+      },
+      {
+        "month": "2025-03",
+        "opening": "0",
+        "gross_import": "2413/100",
+        "eligible": "2413/100",
+        "ineligible": "0",
+        "export_credit": "356963/100",
+        "used": "2413/100",
+        "cash_due": "0",
+        "closing": "7091/2"
+      },
+      {
+        "month": "2025-04",
+        "opening": "7091/2",
+        "gross_import": "2471/100",
+        "eligible": "2471/100",
+        "ineligible": "0",
+        "export_credit": "1147/50",
+        "used": "2471/100",
+        "cash_due": "0",
+        "closing": "354373/100"
+      },
+      {
+        "month": "2025-05",
+        "opening": "354373/100",
+        "gross_import": "1193/50",
+        "eligible": "1193/50",
+        "ineligible": "0",
+        "export_credit": "382547/100",
+        "used": "1193/50",
+        "cash_due": "0",
+        "closing": "367267/50"
+      },
+      {
+        "month": "2025-06",
+        "opening": "367267/50",
+        "gross_import": "232171/100",
+        "eligible": "232171/100",
+        "ineligible": "0",
+        "export_credit": "1/100",
+        "used": "232171/100",
+        "cash_due": "0",
+        "closing": "125591/25"
+      },
+      {
+        "month": "2025-07",
+        "opening": "125591/25",
+        "gross_import": "1181/50",
+        "eligible": "1181/50",
+        "ineligible": "0",
+        "export_credit": "192251/100",
+        "used": "1181/50",
+        "cash_due": "0",
+        "closing": "692253/100"
+      },
+      {
+        "month": "2025-08",
+        "opening": "692253/100",
+        "gross_import": "209153/100",
+        "eligible": "209153/100",
+        "ineligible": "0",
+        "export_credit": "0",
+        "used": "209153/100",
+        "cash_due": "0",
+        "closing": "4831"
+      },
+      {
+        "month": "2025-09",
+        "opening": "4831",
+        "gross_import": "598/25",
+        "eligible": "598/25",
+        "ineligible": "0",
+        "export_credit": "45903/20",
+        "used": "598/25",
+        "cash_due": "0",
+        "closing": "710223/100"
+      },
+      {
+        "month": "2025-10",
+        "opening": "710223/100",
+        "gross_import": "70276/25",
+        "eligible": "70276/25",
+        "ineligible": "0",
+        "export_credit": "0",
+        "used": "70276/25",
+        "cash_due": "0",
+        "closing": "429119/100"
+      },
+      {
+        "month": "2025-11",
+        "opening": "429119/100",
+        "gross_import": "2399/100",
+        "eligible": "2399/100",
+        "ineligible": "0",
+        "export_credit": "9387/4",
+        "used": "2399/100",
+        "cash_due": "0",
+        "closing": "132279/20"
+      },
+      {
+        "month": "2025-12",
+        "opening": "132279/20",
+        "gross_import": "77936/25",
+        "eligible": "77936/25",
+        "ineligible": "0",
+        "export_credit": "1/100",
+        "used": "77936/25",
+        "cash_due": "0",
+        "closing": "87413/25"
+      }
+    ]
+  },
+  "optimization_certificate": {
+    "admissible_monthly_lattice_counts": [
+      80001,
+      430323,
+      80001,
+      650001,
+      80001,
+      458897,
+      80001,
+      492634,
+      80001,
+      444224,
+      80001,
+      418157
+    ],
+    "actual_distinct_states_evaluated": [
+      44,
+      115,
+      42,
+      151,
+      44,
+      154,
+      42,
+      144,
+      40,
+      105,
+      38,
+      105
+    ],
+    "pruning": "per-affine-band; posted net error <= PHP 0.04; inspect all states within PHP 0.10 of each band endpoint raw optimum"
+  }
+}

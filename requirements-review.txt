@@ -1,0 +1,6 @@
+# Optional: steady model/case CLI need no external packages.
+numpy==2.5.4
+matplotlib==3.11.2
+pytest==9.0.3
+Markdown==3.11.4
+beautifulsoup4==4.14.3

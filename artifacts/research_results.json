@@ -1,0 +1,659 @@
+{
+  "model": "conditional ordinary non-lifeline import tariff; QE social subsidies on gross consumption, municipal 0.5%, one continuing commissioned account, eligible whole covered import bill, no battery/curtailment, zero opening credit",
+  "rounding": "exact rational until presentation; private per-line/meter rounding not claimed",
+  "months": 12,
+  "nasa_hours": 8760,
+  "DOE_series_length": [
+    108,
+    108
+  ],
+  "april_checks": {
+    "quote_3000_has_witness": false,
+    "quote_5500_has_witness": false,
+    "flat_hourly_quote_exact_PHP": "49653166956443077/12500000000000",
+    "flat_hourly_quote_has_witness": true,
+    "naive_can_falsely_reject_feasible_max": true
+  },
+  "annual": {
+    "base_2kw_450kWh": {
+      "baseline_PHP": "75004.91",
+      "minimum": {
+        "saving_bound_PHP": "20917.94",
+        "saving_exact_PHP": "13073710607741/625000000",
+        "cash_PHP": "54086.98",
+        "attained": true,
+        "self_use_kWh": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "closing_credit_PHP": "0.00",
+        "ledger_exact_PHP": [
+          {
+            "month": "2025-01",
+            "opening": "0",
+            "gross_import": "5841193347/1000000",
+            "eligible": "5841193347/1000000",
+            "ineligible": "0",
+            "export_credit": "46873145127/31250000",
+            "used": "46873145127/31250000",
+            "cash_due": "542656587867/125000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-02",
+            "opening": "0",
+            "gross_import": "2378225871/400000",
+            "eligible": "2378225871/400000",
+            "ineligible": "0",
+            "export_credit": "60712389569/39062500",
+            "used": "60712389569/39062500",
+            "cash_due": "5489159380667/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-03",
+            "opening": "0",
+            "gross_import": "12128640381/2000000",
+            "eligible": "12128640381/2000000",
+            "ineligible": "0",
+            "export_credit": "322955084367/156250000",
+            "used": "322955084367/156250000",
+            "cash_due": "4996759563189/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-04",
+            "opening": "0",
+            "gross_import": "12779064873/2000000",
+            "eligible": "12779064873/2000000",
+            "ineligible": "0",
+            "export_credit": "397144192487/156250000",
+            "used": "397144192487/156250000",
+            "cash_due": "4809762005729/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-05",
+            "opening": "0",
+            "gross_import": "6052083039/1000000",
+            "eligible": "6052083039/1000000",
+            "ineligible": "0",
+            "export_credit": "137593353129/62500000",
+            "used": "137593353129/62500000",
+            "cash_due": "481323673617/125000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-06",
+            "opening": "0",
+            "gross_import": "6003632601/1000000",
+            "eligible": "6003632601/1000000",
+            "ineligible": "0",
+            "export_credit": "15831946224/9765625",
+            "used": "15831946224/9765625",
+            "cash_due": "2739025817289/625000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-07",
+            "opening": "0",
+            "gross_import": "12446813313/2000000",
+            "eligible": "12446813313/2000000",
+            "ineligible": "0",
+            "export_credit": "39346536669/31250000",
+            "used": "39346536669/31250000",
+            "cash_due": "1241079370773/250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-08",
+            "opening": "0",
+            "gross_import": "650542491/100000",
+            "eligible": "650542491/100000",
+            "ineligible": "0",
+            "export_credit": "751420188/390625",
+            "used": "751420188/390625",
+            "cash_due": "57272365359/12500000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-09",
+            "opening": "0",
+            "gross_import": "12844186749/2000000",
+            "eligible": "12844186749/2000000",
+            "ineligible": "0",
+            "export_credit": "181280047587/125000000",
+            "used": "181280047587/125000000",
+            "cash_due": "1242963248451/250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-10",
+            "opening": "0",
+            "gross_import": "13053892257/2000000",
+            "eligible": "13053892257/2000000",
+            "ineligible": "0",
+            "export_credit": "270462440993/156250000",
+            "used": "270462440993/156250000",
+            "cash_due": "5994983132681/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-11",
+            "opening": "0",
+            "gross_import": "659541231/100000",
+            "eligible": "659541231/100000",
+            "ineligible": "0",
+            "export_credit": "23136449081/15625000",
+            "used": "23136449081/15625000",
+            "cash_due": "319667473051/62500000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-12",
+            "opening": "0",
+            "gross_import": "6435302661/1000000",
+            "eligible": "6435302661/1000000",
+            "ineligible": "0",
+            "export_credit": "62022704733/39062500",
+            "used": "62022704733/39062500",
+            "cash_due": "3029700887397/625000000",
+            "closing": "0"
+          }
+        ]
+      },
+      "maximum": {
+        "saving_bound_PHP": "41443.71",
+        "saving_exact_PHP": "32377900940397563/781250000000",
+        "cash_PHP": "33561.20",
+        "attained": true,
+        "self_use_kWh": [
+          "13717631/62500",
+          "3361891/15625",
+          "18317457/62500",
+          "10202281/31250",
+          "19059891/62500",
+          "14340531/62500",
+          "10568503/62500",
+          "153948/625",
+          "2395761/12500",
+          "13881971/62500",
+          "12043961/62500",
+          "3266846/15625"
+        ],
+        "closing_credit_PHP": "0.00",
+        "ledger_exact_PHP": [
+          {
+            "month": "2025-01",
+            "opening": "0",
+            "gross_import": "8737040845554477/3125000000000",
+            "eligible": "8737040845554477/3125000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "8737040845554477/3125000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-02",
+            "opening": "0",
+            "gross_import": "906959306064521/312500000000",
+            "eligible": "906959306064521/312500000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "906959306064521/312500000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-03",
+            "opening": "0",
+            "gross_import": "12087758689894737/6250000000000",
+            "eligible": "12087758689894737/6250000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "12087758689894737/6250000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-04",
+            "opening": "0",
+            "gross_import": "5052978973313993/3125000000000",
+            "eligible": "5052978973313993/3125000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "5052978973313993/3125000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-05",
+            "opening": "0",
+            "gross_import": "697049637516033/390625000000",
+            "eligible": "697049637516033/390625000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "697049637516033/390625000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-06",
+            "opening": "0",
+            "gross_import": "537945353759901/195312500000",
+            "eligible": "537945353759901/195312500000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "537945353759901/195312500000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-07",
+            "opening": "0",
+            "gross_import": "22744331358327729/6250000000000",
+            "eligible": "22744331358327729/6250000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "22744331358327729/6250000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-08",
+            "opening": "0",
+            "gross_import": "8664682991823/3125000000",
+            "eligible": "8664682991823/3125000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "8664682991823/3125000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-09",
+            "opening": "0",
+            "gross_import": "4329093604270029/1250000000000",
+            "eligible": "4329093604270029/1250000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "4329093604270029/1250000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-10",
+            "opening": "0",
+            "gross_import": "19443404165526967/6250000000000",
+            "eligible": "19443404165526967/6250000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "19443404165526967/6250000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-11",
+            "opening": "0",
+            "gross_import": "2217915688114627/625000000000",
+            "eligible": "2217915688114627/625000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "2217915688114627/625000000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-12",
+            "opening": "0",
+            "gross_import": "1265108635770433/390625000000",
+            "eligible": "1265108635770433/390625000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "0",
+            "cash_due": "1265108635770433/390625000000",
+            "closing": "0"
+          }
+        ]
+      },
+      "incorrect_sum_separately_settled_min_PHP": "20917.94",
+      "incorrect_sum_separately_settled_max_PHP": "41443.71"
+    },
+    "carryover_stress_4kw_80_650": {
+      "baseline_PHP": "60675.38",
+      "minimum": {
+        "saving_bound_PHP": "41835.87",
+        "saving_exact_PHP": "13073710607741/312500000",
+        "cash_PHP": "18839.51",
+        "attained": true,
+        "self_use_kWh": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "closing_credit_PHP": "0.00",
+        "ledger_exact_PHP": [
+          {
+            "month": "2025-01",
+            "opening": "0",
+            "gross_import": "1197461091/1250000",
+            "eligible": "1197461091/1250000",
+            "ineligible": "0",
+            "export_credit": "46873145127/15625000",
+            "used": "1197461091/1250000",
+            "cash_due": "0",
+            "closing": "63809762979/31250000"
+          },
+          {
+            "month": "2025-02",
+            "opening": "63809762979/31250000",
+            "gross_import": "3430939147/400000",
+            "eligible": "3430939147/400000",
+            "ineligible": "0",
+            "export_credit": "60712389569/19531250",
+            "used": "804747931447/156250000",
+            "cash_due": "4283701382799/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-03",
+            "opening": "0",
+            "gross_import": "623522417/625000",
+            "eligible": "623522417/625000",
+            "ineligible": "0",
+            "export_credit": "322955084367/78125000",
+            "used": "623522417/625000",
+            "cash_due": "0",
+            "closing": "122507391121/39062500"
+          },
+          {
+            "month": "2025-04",
+            "opening": "122507391121/39062500",
+            "gross_import": "18437269261/2000000",
+            "eligible": "18437269261/2000000",
+            "ineligible": "0",
+            "export_credit": "397144192487/78125000",
+            "used": "642158974729/78125000",
+            "cash_due": "1248749692461/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-05",
+            "opening": "0",
+            "gross_import": "1244325467/1250000",
+            "eligible": "1244325467/1250000",
+            "ineligible": "0",
+            "export_credit": "137593353129/31250000",
+            "used": "1244325467/1250000",
+            "cash_due": "0",
+            "closing": "53242608227/15625000"
+          },
+          {
+            "month": "2025-06",
+            "opening": "53242608227/15625000",
+            "gross_import": "8661223757/1000000",
+            "eligible": "8661223757/1000000",
+            "ineligible": "0",
+            "export_credit": "31663892448/9765625",
+            "used": "519524180719/78125000",
+            "cash_due": "1257071402373/625000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-07",
+            "opening": "0",
+            "gross_import": "641198691/625000",
+            "eligible": "641198691/625000",
+            "ineligible": "0",
+            "export_credit": "39346536669/15625000",
+            "used": "641198691/625000",
+            "cash_due": "0",
+            "closing": "11658284697/7812500"
+          },
+          {
+            "month": "2025-08",
+            "opening": "11658284697/7812500",
+            "gross_import": "938603487/100000",
+            "eligible": "938603487/100000",
+            "ineligible": "0",
+            "export_credit": "1502840376/390625",
+            "used": "41715092217/7812500",
+            "cash_due": "252906441639/62500000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-09",
+            "opening": "0",
+            "gross_import": "663274993/625000",
+            "eligible": "663274993/625000",
+            "ineligible": "0",
+            "export_credit": "181280047587/62500000",
+            "used": "663274993/625000",
+            "cash_due": "0",
+            "closing": "114952548287/62500000"
+          },
+          {
+            "month": "2025-10",
+            "opening": "114952548287/62500000",
+            "gross_import": "18834242149/2000000",
+            "eligible": "18834242149/2000000",
+            "ineligible": "0",
+            "export_credit": "270462440993/78125000",
+            "used": "1656612505407/312500000",
+            "cash_due": "5144951321497/1250000000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-11",
+            "opening": "0",
+            "gross_import": "273013061/250000",
+            "eligible": "273013061/250000",
+            "ineligible": "0",
+            "export_credit": "23136449081/7812500",
+            "used": "273013061/250000",
+            "cash_due": "0",
+            "closing": "58419163699/31250000"
+          },
+          {
+            "month": "2025-12",
+            "opening": "58419163699/31250000",
+            "gross_import": "9284747177/1000000",
+            "eligible": "9284747177/1000000",
+            "ineligible": "0",
+            "export_credit": "62022704733/19531250",
+            "used": "788277456359/156250000",
+            "cash_due": "2649857160189/625000000",
+            "closing": "0"
+          }
+        ]
+      },
+      "maximum": {
+        "saving_bound_PHP": "60387.73",
+        "saving_exact_PHP": "9435582221924229/156250000000",
+        "cash_PHP": "287.66",
+        "attained": true,
+        "self_use_kWh": [
+          "80",
+          "6723782/15625",
+          "80",
+          "650",
+          "80",
+          "14340531/31250",
+          "80",
+          "307896/625",
+          "80",
+          "13881971/31250",
+          "80",
+          "6533692/15625"
+        ],
+        "closing_credit_PHP": "3496.53",
+        "ledger_exact_PHP": [
+          {
+            "month": "2025-01",
+            "opening": "0",
+            "gross_import": "48267/2000",
+            "eligible": "48267/2000",
+            "ineligible": "0",
+            "export_credit": "38330645127/15625000",
+            "used": "48267/2000",
+            "cash_due": "0",
+            "closing": "75907118379/31250000"
+          },
+          {
+            "month": "2025-02",
+            "opening": "75907118379/31250000",
+            "gross_import": "53060277271737/19531250000",
+            "eligible": "53060277271737/19531250000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "75907118379/31250000",
+            "cash_due": "2809164142431/9765625000",
+            "closing": "0"
+          },
+          {
+            "month": "2025-03",
+            "opening": "0",
+            "gross_import": "48267/2000",
+            "eligible": "48267/2000",
+            "ineligible": "0",
+            "export_credit": "278877584367/78125000",
+            "used": "48267/2000",
+            "cash_due": "0",
+            "closing": "553984309359/156250000"
+          },
+          {
+            "month": "2025-04",
+            "opening": "553984309359/156250000",
+            "gross_import": "39537/1600",
+            "eligible": "39537/1600",
+            "ineligible": "0",
+            "export_credit": "1791848737/78125000",
+            "used": "39537/1600",
+            "cash_due": "0",
+            "closing": "2214827886707/625000000"
+          },
+          {
+            "month": "2025-05",
+            "opening": "2214827886707/625000000",
+            "gross_import": "47691/2000",
+            "eligible": "47691/2000",
+            "ineligible": "0",
+            "export_credit": "119545853129/31250000",
+            "used": "47691/2000",
+            "cash_due": "0",
+            "closing": "4590841511787/625000000"
+          },
+          {
+            "month": "2025-06",
+            "opening": "4590841511787/625000000",
+            "gross_import": "3627644426592791/1562500000000",
+            "eligible": "3627644426592791/1562500000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "3627644426592791/1562500000000",
+            "cash_due": "0",
+            "closing": "7849459352874709/1562500000000"
+          },
+          {
+            "month": "2025-07",
+            "opening": "7849459352874709/1562500000000",
+            "gross_import": "47223/2000",
+            "eligible": "47223/2000",
+            "ineligible": "0",
+            "export_credit": "30039036669/15625000",
+            "used": "47223/2000",
+            "cash_due": "0",
+            "closing": "10816470051024709/1562500000000"
+          },
+          {
+            "month": "2025-08",
+            "opening": "10816470051024709/1562500000000",
+            "gross_import": "1634015811849/781250000",
+            "eligible": "1634015811849/781250000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "1634015811849/781250000",
+            "cash_due": "0",
+            "closing": "7548438427326709/1562500000000"
+          },
+          {
+            "month": "2025-09",
+            "opening": "7548438427326709/1562500000000",
+            "gross_import": "47817/2000",
+            "eligible": "47817/2000",
+            "ineligible": "0",
+            "export_credit": "143446547587/62500000",
+            "used": "47817/2000",
+            "cash_due": "0",
+            "closing": "11097245085751709/1562500000000"
+          },
+          {
+            "month": "2025-10",
+            "opening": "11097245085751709/1562500000000",
+            "gross_import": "8784519610839467/3125000000000",
+            "eligible": "8784519610839467/3125000000000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "8784519610839467/3125000000000",
+            "cash_due": "0",
+            "closing": "13409970560663951/3125000000000"
+          },
+          {
+            "month": "2025-11",
+            "opening": "13409970560663951/3125000000000",
+            "gross_import": "47961/2000",
+            "eligible": "47961/2000",
+            "ineligible": "0",
+            "export_credit": "18333949081/7812500",
+            "used": "47961/2000",
+            "cash_due": "0",
+            "closing": "20668611130563951/3125000000000"
+          },
+          {
+            "month": "2025-12",
+            "opening": "20668611130563951/3125000000000",
+            "gross_import": "608872303739183/195312500000",
+            "eligible": "608872303739183/195312500000",
+            "ineligible": "0",
+            "export_credit": "0",
+            "used": "608872303739183/195312500000",
+            "cash_due": "0",
+            "closing": "10926654270737023/3125000000000"
+          }
+        ]
+      },
+      "incorrect_sum_separately_settled_min_PHP": "28049.33",
+      "incorrect_sum_separately_settled_max_PHP": "47615.22"
+    }
+  },
+  "base_2kw_system_loss_rate_sensitivity": {
+    "rounded_rate_lower": {
+      "minimum_PHP": "20917.94",
+      "maximum_PHP": "41443.69"
+    },
+    "rounded_rate_upper": {
+      "minimum_PHP": "20917.94",
+      "maximum_PHP": "41443.73"
+    }
+  }
+}

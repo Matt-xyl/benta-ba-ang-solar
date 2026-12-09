@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "fetched_utc": "2026-12-09T14:04:40.694778+00:00",
+  "datasets": [
+    {
+      "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=120.98&latitude=14.60&start=20241231&end=20251231&format=JSON&time-standard=UTC",
+      "raw_sha256": "9528acb649bf89a317678cedb58c64bb6ea2a0db64df405fa63d47643b2c140d",
+      "file": "nasa_manila_2025.csv",
+      "file_sha256": "03f74a4ef9e4f0e08a5b820a0a7000ddb26830323b3cc5cc6338273c36ff5471",
+      "source_unit": "Wh/m^2",
+      "records": 8760,
+      "lon": 120.98,
+      "lat": 14.6,
+      "source": [
+        "SYN1DEG"
+      ],
+      "time_standard": "UTC converted to UTC+08:00",
+      "attribution": "NASA POWER Project, NASA Langley Research Center"
+    },
+    {
+      "url": "https://docs.google.com/spreadsheets/d/1oGc1iGpacELS6tkHjesvAeKZo8v2iv4UkYFY04e0p-I/export?format=csv&gid=0",
+      "raw_sha256": "7ba658338fab02196cdf1469478565237d2ad6dd3ebd2dc848cf5e00200aa7f8",
+      "file": "doe_meralco_residential.csv",
+      "file_sha256": "b9705600c18180dfb718935a4fc821950a5f6abe17c5f41422f2616616ef2955",
+      "records": 108,
+      "missing": 1,
+      "attribution": "Philippine Department of Energy, electricity prices, MERALCO row only; summary not settlement rate"
+    },
+    {
+      "url": "https://docs.google.com/spreadsheets/d/1oGc1iGpacELS6tkHjesvAeKZo8v2iv4UkYFY04e0p-I/export?format=csv&gid=714337242",
+      "raw_sha256": "e31d9003bde861ff66da22c673032c824175376d6da43538759a669f9a6a61a2",
+      "file": "doe_meralco_generation.csv",
+      "file_sha256": "e0f611f933ad2c55d95ae5f2cc6eb0f97f4d0e9ecb9757fceb57fea7db7caa3d",
+      "records": 108,
+      "missing": 25,
+      "attribution": "Philippine Department of Energy, electricity prices, MERALCO row only; summary not settlement rate"
+    }
+  ]
+}
