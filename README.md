@@ -1,4 +1,35 @@
-# Benta ba ang Solar?
+# When two kilowatt-hours of storage move a bill across a tariff step
+
+A **hypothetical four-hour trace** under the April 2025 Meralco rate schedule has **401.75 kWh** of monthly imports with solar alone. A 2 kWh battery brings imports to **399.95 kWh**. Modeled cash due drops from **₱5,683.66 to ₱5,448.01**. The **₱235.65** difference is operating cash only: no purchase price, battery aging, lifetime, or payback is inferred.
+
+| Slot (one hour each) | End-use load | PV | AC charge | AC discharge | End SOC |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 3 | 1.5625 | 0 | 1.25 |
+| 2 | 1 | 2 | 0.9375 | 0 | 2 |
+| 3 | 2 | 0 | 0 | 1.8 | 0 |
+| 4 | 2 | 0 | 0 | 0 | 0 |
+
+Every entry except slot number is **kWh**. The remainder of the illustrative month is 397.75 kWh of grid load with no PV and no battery movement. Direct solar serves load before charging. Charging takes 2.5 kWh and returns 1.8 kWh; the remaining 0.7 kWh is lost, not credited. Several schedules can have the same monthly bill; the table gives one feasible optimum in the discrete model.
+
+### Reproduce the witness
+
+```sh
+python -m solar.storage_dispatch
+python -m pytest -q
+```
+
+`optimize(slots, battery, tariff=..., background_load=...)` accepts exact values such as `"1/4"` rather than binary floats. `Slot(hours, load_kwh, pv_kwh)` contains energies for a slot, not power. A 2 kW AC power limit permits at most 1 kWh over 30 minutes. Capacity is internal energy; SOC changes in 0.25 kWh internal steps in the example. Charge and discharge efficiencies are respectively 0.8 and 0.9. SOC starts and ends at zero. Charging from grid, discharging to grid, simultaneous charge/discharge, self-discharge, and compounding credit across billing months are excluded.
+
+### What the algorithm proves
+
+It enumerates reachable pairs **(end SOC, cumulative internal charge)** in time order. For a fixed pair, cumulative internal discharge equals cumulative internal charge minus SOC. Thus the meter totals, all future choices and the eventual monthly bill depend only on the state, under the stated assumptions. A predecessor for each state reconstructs a feasible trace. The solver considers *every* reachable terminal-throughput value rather than assuming maximum throughput is optimal. This gives an optimum for the declared SOC grid, not for continuous dispatch. The budget is 32 slots, 64 capacity ticks and two million candidate transitions; oversized searches stop instead of quietly approximating.
+
+The test suite independently enumerates tiny action sequences, calculates their cash cost directly with Decimal tariff components, and checks returned schedules slot by slot. Zero capacity reduces exactly to PV alone. Shuffling the PV arrival can change what is feasible.
+
+**Boundary:** This counterfactual applies the historical, unrounded central April rate schedule and same-month export credit, floored at zero cash due. The social-subsidy basis is end-use load (battery losses excluded). That is a modeling assumption, not a claim about an approved battery settlement contract. The four hours are constructed to expose a discontinuity, not taken from a real household or the repository's irradiance series. [Tariff provenance and precision](docs/TARIFFS.md).
+
+## Original research and sources
+
 
 > **On a 450 kWh Meralco bill (April 2025), a 2 kWp Manila solar array can reduce your monthly cash bill by ₱2,541.72 to ₱4,772.58—yet saving *exact* ₱3,000 is mathematically impossible.**
 
