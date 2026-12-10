@@ -33,7 +33,7 @@ For April 2025, a non-lifeline customer using 450 kWh has a modeled bill of ₱6
 | Assume uniform hourly demand, net energy within each hour | ₱3,972.25. Know the same household’s hourly totals, but permit physically admissible within-hour mismatch, and the interval is **₱2,541.72–₱3,972.25**. |
 | Post import bills and export credits to cents, restrict feasible self-use to a 0.001 kWh grid | **₱2,541.72–₱4,772.57**, exact for the stated discrete model. 326,473 attainable grid states, only 150 billed, with an independently testable pruning proof. This grid is a modeling choice, not a confirmed meter specification. |
 
-The continuous model keeps money and energy as exact fractions until it displays the result. The second model rounds bills and credits when it posts them. That posting rule accounts for the one-centavo difference.
+The continuous model keeps money and energy as exact fractions until it displays the result. The second model rounds bills and credits when it posts them. The models differ by one centavo at the upper end.
 
 ### How closely the calculator matches published bills
 
@@ -49,7 +49,7 @@ The continuous model keeps money and energy as exact fractions until it displays
 
 ### Carrying credit from month to month
 
-The load and generation models run independently for twelve months. The bill calculation settles them in order so unused credit carries forward. At 450 kWh each month, 2 kWp and 0.5% local tax, the continuous 2025 savings range is ₱20,917.94–₱41,443.71 on a modeled no-solar bill of ₱75,004.91. July and September use the central published rates. If each month's loss rate differs by up to 0.00005 peso/kWh, the outer annual envelope is ₱20,917.94–₱41,443.73, compared with ₱41,443.71 at the published central upper end. This allowance covers only that uncertainty in the coefficient. It gives no measure of accuracy for a customer's invoice.
+The load and generation models run independently for twelve months. The bill calculation settles them in order so unused credit carries forward. At 450 kWh each month, 2 kWp and 0.5% local tax, the continuous 2025 savings range is ₱20,917.94–₱41,443.71 on a modeled no-solar bill of ₱75,004.91. July and September use the central published rates. If the loss rates for those months differ by up to 0.00005 peso/kWh, the outer annual envelope is ₱20,917.94–₱41,443.73, compared with ₱41,443.71 at the published central upper end. This allowance covers only that uncertainty in the coefficient. It gives no measure of accuracy for a customer's invoice.
 
 In a deliberately extreme case, demand alternates between 80 and 650 kWh with a 4 kWp array. Carrying credit forward gives a modeled savings range of ₱41,835.87–₱60,387.73. Resetting the bank every month gives ₱28,049.33–₱47,615.22 instead. Cash saved excludes the ending credit balance and equipment cost. The two results differ because of how the credit is booked; they don't represent two earning opportunities. [See credit-bank graphic](artifacts/figure-03-credit-bank.png).
 

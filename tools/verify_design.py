@@ -1,8 +1,11 @@
 """Static acceptance for the visual edition. Visual inspection remains separate."""
-import argparse,re
+import argparse,base64,sys
 from pathlib import Path
 import pymupdf as pdf
 from bs4 import BeautifulSoup
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from solar.companion_plates import PLATES, original_svg
+from solar.plate_checks import verify_plate
 
 def verify(out):
     doc=pdf.open(out/'Benta-ba-ang-Solar-Research-Brief.pdf')
@@ -37,15 +40,18 @@ def verify(out):
                 overlap=a&b
                 assert overlap.is_empty or overlap.width<2 or overlap.height<2,(i,str(a),str(b),'overlapping text')
         assert '\ufffd' not in extracted
-    for f in sorted(out.glob('figure-*.svg')):
-        s=f.read_text('utf8')
-        assert '<svg' in s and len(re.findall('<path',s))>10 and '<image' not in s
-        assert '<linearGradient' not in s and '<radialGradient' not in s
+    for name in PLATES:
+        f=out/('figure-'+name+'.svg')
+        verify_plate(name,f.read_text('utf8'))
     h=BeautifulSoup((out/'Benta-ba-ang-Solar-Technical-Companion.html').read_text('utf8'),'html.parser')
     ids=[e['id'] for e in h.select('[id]')]
     assert len(ids)==len(set(ids)),[n for n in ids if ids.count(n)>1]
     for e in h.select('nav a'):assert e['href'][1:] in ids
     assert len(h.select('img'))==3 and all(a['src'].startswith('data:image/svg+xml;base64,') and a['alt'] for a in h.select('img'))
+    for name, img in zip(PLATES, h.select('img'), strict=True):
+        embedded=base64.b64decode(img['src'].split(',',1)[1],validate=True)
+        assert embedded==original_svg(name), 'embedded historical figure changed: '+name
+        verify_plate(name,embedded.decode('utf8'))
     print('PASS six portrait vector pages, original numeric anchors, selected clickable primary links, bounds/overlap scan, three no-raster SVGs, companion navigation and alt text.')
 
 if __name__=='__main__':
