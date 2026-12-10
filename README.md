@@ -10,6 +10,10 @@
 
 [The Missing ₱3,000 (75-second film, MP4)](artifacts/the-missing-3000.mp4) traces the jump in modeled April savings when grid imports drop to 400 kWh. [English captions (SRT)](artifacts/the-missing-3000.en.srt).
 
+### Can my exact saving happen?
+
+Run `python -m solar.april_claim 3000` for a three-row meter check. The rows show both sides of the 400 kWh breakpoint. The decision checks every attainable segment, not just those three rows. Try `3200` for comparison. The historic calculation uses unrounded money; rounding the displayed result does not define membership.
+
 ### The one-minute result
 
 For **April 2025**, the no-solar bill modeled for a non-lifeline customer at 450 kWh is **₱6,389.53**. A horizontal 2 kWp array at an assumed 0.80 performance ratio produces **326.472992 modeled kWh** from satellite-derived hourly irradiance estimates. With only a monthly load total, and a 4 kW maximum load, the continuous model admits **₱2,541.72 to ₱4,772.58** of cash bill reduction. Both ends have constructive physical witnesses. This is a historical *set of possibilities*, not a prediction, probability, quote, payback date or recommendation to buy.
