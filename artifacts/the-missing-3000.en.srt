@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:07,999
+Can a ₱3,000 solar quote fall between the best and worst cases but still be impossible?
+
+2
+00:00:08,000 --> 00:00:16,999
+The 450 kWh April bill is modeled at ₱6,389.53. The average-price shortcut gives ₱4,635.58, but exports earn a different credit.
+
+3
+00:00:17,000 --> 00:00:26,999
+NASA POWER supplied 8,760 hourly irradiance estimates for Manila. April's 720 hours yield 326.473 kWh of modeled solar generation.
+
+4
+00:00:27,000 --> 00:00:37,999
+Each example hour contains identical amounts of demand and solar. Shifting the timing changes how much solar is used on site.
+
+5
+00:00:38,000 --> 00:00:42,199
+April savings depend on how much solar
+power the household uses on site.
+
+6
+00:00:42,200 --> 00:00:46,199
+Across possible schedules, modeled savings
+span ₱2,541.72 to ₱4,772.58.
+
+7
+00:00:46,200 --> 00:00:49,999
+But not every amount is possible.
+₱3,000 falls in this gap.
+
+8
+00:00:50,000 --> 00:00:54,999
+450 − 50 = 400 kWh: demand minus solar
+used on site gives grid imports.
+
+9
+00:00:55,000 --> 00:00:59,199
+As imports fall toward 400 kWh,
+savings approach about ₱2,859.68.
+
+10
+00:00:59,200 --> 00:01:03,999
+At 400 kWh, the rate drops on all imports.
+Savings jump to about ₱3,089.36.
+
+11
+00:01:04,000 --> 00:01:07,999
+No schedule in this April model
+saves exactly ₱3,000.
+
+12
+00:01:08,000 --> 00:01:11,499
+Ask when the household uses electricity,
+not just what a quote promises.
+
+13
+00:01:11,500 --> 00:01:15,000
+Metering and cent rounding cap
+modeled savings at ₱4,772.57.
