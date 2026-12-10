@@ -1,4 +1,26 @@
-# Benta ba ang Solar?
+# Where the 2025 Meralco tariff actually jumps
+
+Across 12 historical schedules, the bill jumps at **200, 300, and 400 kWh**, where the distribution rate changes for *all* units. It stays continuous at **650, 1,000, and 1,500 kWh**, where only *additional* units incur a higher energy tax. That is 36 jumps and 36 continuous slope changes. These are properties of the supplied rate schedules, not estimates from neighboring rounded bills.
+
+### Can a 450 kWh household save exactly ₱3,000 in April?
+
+Not in the stated no-storage model. Here is its entire set of cash savings, not just the minimum and maximum:
+
+| Lower end (PHP) | Lower end included? | Upper end (PHP) | Upper end included? |
+|---:|:---:|---:|:---:|
+| 2,541.72 | Yes | 2,859.68 | No |
+| 3,089.36 | Yes | 3,667.85 | No |
+| 3,766.70 | Yes | 4,312.24 | No |
+| 4,382.10 | Yes | 4,772.58 | Yes |
+
+**Table endpoints are rounded for reading.** Inclusion refers to each underlying exact value in [the rational interval table](atlas/attainable-savings.csv), not to its rounded label. The ₱3,000 target lies between the first and second components. This is about one modeled billing period and the pinned 2025 rates, not today's tariff, customer-invoice validation, an estimated saving, or a measured household.
+
+**Reproduce:** `python -m solar.cliff_atlas --out atlas` and `python -m pytest -q`. [Every threshold, one-sided limit and slope difference (CSV)](atlas/tariff-breakpoints.csv). The threshold CSV uses the ordinary residential bill with a 0.5% municipal rate on the model's taxable base, while the savings calculation uses gross consumption for the qualifying-export customer's social-subsidy basis. Both use the unrounded central coefficients; July and September are flagged because of published rate precision. This is not the separate posted-centavo model.
+
+For each fixed tariff band, saving is baseline less the settled cash liability. On the interior, this is an affine function clipped at the no-refund cash floor. The image of an open interval generally has open endpoints, but a flat segment attains its constant value. We add the actual bill at each included threshold separately, then form the union without bridging excluded points. An independent test extrapolates *within* each band from exact Decimal bills and checks the jump against (q × Δr × (1 + VAT + local tax)), before rounding.
+
+## Original research and sources
+
 
 > **On a 450 kWh Meralco bill (April 2025), a 2 kWp Manila solar array can reduce your monthly cash bill by ₱2,541.72 to ₱4,772.58—yet saving *exact* ₱3,000 is mathematically impossible.**
 
