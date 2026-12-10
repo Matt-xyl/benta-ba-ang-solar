@@ -10,6 +10,13 @@
 
 [The Missing ₱3,000 (75-second film, MP4)](artifacts/the-missing-3000.mp4) traces the jump in modeled April savings when grid imports drop to 400 kWh. [English captions (SRT)](artifacts/the-missing-3000.en.srt).
 
+## Branches & Major Variants
+
+| Branch | What changes |
+|---|---|
+| [Tariff cliff atlas](https://github.com/Matt-xyl/benta-ba-ang-solar/tree/variant/tariff-cliff-atlas) | Twelve schedules have 36 true jumps in 72 checks. The April example has four separate ranges of attainable savings. |
+| [Storage-coupled dispatch](https://github.com/Matt-xyl/benta-ba-ang-solar/tree/variant/storage-coupled-dispatch) | In a four-hour synthetic trace, 2 kWh of storage moves monthly imports from 401.75 to 399.95 kWh, crossing April's 400 kWh tariff step. |
+
 ### Can my exact saving happen?
 
 Run `python -m solar.april_claim 3000` for a three-row meter check. The rows show both sides of the 400 kWh breakpoint. The decision checks every attainable segment, not just those three rows. Try `3200` for comparison. The historic calculation uses unrounded money; rounding the displayed result does not define membership.
