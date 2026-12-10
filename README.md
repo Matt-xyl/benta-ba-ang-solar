@@ -1,12 +1,12 @@
 # Benta ba ang Solar?
 
-> **On a 450 kWh Meralco bill (April 2025), a 2 kWp Manila solar array can reduce your monthly cash bill by ₱2,541.72 to ₱4,772.58—yet saving *exact* ₱3,000 is mathematically impossible.**
+> For a 450 kWh Meralco bill in April 2025, the model puts savings from a 2 kWp Manila array between ₱2,541.72 and ₱4,772.58. No load pattern in the model saves exactly ₱3,000.
 
 ![Why saving exact ₱3,000 is impossible on a 450 kWh Meralco bill](artifacts/social-preview-cliff.png)
 
-**What can a monthly electricity bill actually tell you about a solar quote in Manila?** Less than a single payback number suggests, but enough to rule out inflated claims. This offline applied-math study finds every defensible extreme under stated power, billing, and settlement assumptions—supplying exact load-path witnesses instead of guessing a typical household.
+A monthly bill doesn't say how much power a household used while its panels were generating. This offline study asks which savings a Manila solar quote can support given the limits on power, billing and settlement. For each extreme it gives a feasible load path that attains it.
 
-**Open-source release (MIT License):** [Six-page institutional research dossier (PDF)](artifacts/Benta-ba-ang-Solar-Research-Brief.pdf) · [Technical companion (HTML)](artifacts/Benta-ba-ang-Solar-Technical-Companion.html) · [Three publication plates](docs/FIGURE_REVIEW.md) · [Independent source audit](docs/INDEPENDENT_SOURCE_AUDIT.md)
+The original work is open source (MIT License): [Six-page institutional research dossier (PDF)](artifacts/Benta-ba-ang-Solar-Research-Brief.pdf) · [Technical companion (HTML)](artifacts/Benta-ba-ang-Solar-Technical-Companion.html) · [Three publication plates](docs/FIGURE_REVIEW.md) · [Independent source audit](docs/INDEPENDENT_SOURCE_AUDIT.md)
 
 [The Missing ₱3,000 (75-second film, MP4)](artifacts/the-missing-3000.mp4) traces the jump in modeled April savings when grid imports drop to 400 kWh. [English captions (SRT)](artifacts/the-missing-3000.en.srt).
 
@@ -17,13 +17,13 @@
 | [Tariff cliff atlas](https://github.com/Matt-xyl/benta-ba-ang-solar/tree/variant/tariff-cliff-atlas) | Twelve schedules have 36 true jumps in 72 checks. The April example has four separate ranges of attainable savings. |
 | [Storage-coupled dispatch](https://github.com/Matt-xyl/benta-ba-ang-solar/tree/variant/storage-coupled-dispatch) | In a four-hour synthetic trace, 2 kWh of storage moves monthly imports from 401.75 to 399.95 kWh, crossing April's 400 kWh tariff step. |
 
-### Can my exact saving happen?
+### Check a savings claim
 
-Run `python -m solar.april_claim 3000` for a three-row meter check. The rows show both sides of the 400 kWh breakpoint. The decision checks every attainable segment, not just those three rows. Try `3200` for comparison. The historic calculation uses unrounded money; rounding the displayed result does not define membership.
+Run `python -m solar.april_claim 3000` to see three meter readings that span the 400 kWh breakpoint. The calculation checks every attainable segment before it returns a verdict. Try `3200` for comparison. It checks unrounded historical amounts; two values can round to the same display amount without being equal.
 
-### The one-minute result
+### April bill and generation
 
-For **April 2025**, the no-solar bill modeled for a non-lifeline customer at 450 kWh is **₱6,389.53**. A horizontal 2 kWp array at an assumed 0.80 performance ratio produces **326.472992 modeled kWh** from satellite-derived hourly irradiance estimates. With only a monthly load total, and a 4 kW maximum load, the continuous model admits **₱2,541.72 to ₱4,772.58** of cash bill reduction. Both ends have constructive physical witnesses. This is a historical *set of possibilities*, not a prediction, probability, quote, payback date or recommendation to buy.
+For April 2025, a non-lifeline customer using 450 kWh has a modeled bill of ₱6,389.53 without solar. A horizontal 2 kWp array at an assumed 0.80 performance ratio produces 326.472992 modeled kWh from satellite estimates of hourly irradiance. With a monthly load total and a 4 kW maximum load, cash savings in the continuous model range from ₱2,541.72 to ₱4,772.58. A feasible load pattern reaches each endpoint. The bounds give no probability for any particular saving and cannot predict a bill, give a quote, set a payback date or tell you whether to buy.
 
 | April claim or assumption | What the calculation says |
 |---|---|
@@ -33,9 +33,9 @@ For **April 2025**, the no-solar bill modeled for a non-lifeline customer at 450
 | Assume uniform hourly demand, net energy within each hour | ₱3,972.25. Know the same household’s hourly totals, but permit physically admissible within-hour mismatch, and the interval is **₱2,541.72–₱3,972.25**. |
 | Post import bills and export credits to cents, restrict feasible self-use to a 0.001 kWh grid | **₱2,541.72–₱4,772.57**, exact for the stated discrete model. 326,473 attainable grid states, only 150 billed, with an independently testable pruning proof. This grid is a modeling choice, not a confirmed meter specification. |
 
-**Why a second model?** The first treats money and energy as exact rationals, then rounds for display. The second really posts rounded bills and credits at each step. Their one-centavo difference is a result, not a formatting error.
+The continuous model keeps money and energy as exact fractions until it displays the result. The second model rounds bills and credits when it posts them. That posting rule accounts for the one-centavo difference.
 
-### Can you trust the bill calculator?
+### How closely the calculator matches published bills
 
 | Evidence gate | Actual result |
 |---|---|
@@ -47,15 +47,15 @@ For **April 2025**, the no-solar bill modeled for a non-lifeline customer at 450
 | Offline verification | **40 tests passed, 188 subtests passed**. Independent grid oracle enumerated 6,408 single-month cases and 374 two-month paths/bank scenarios. |
 | Customer net-metering invoices | **Not validated against private customer statements.** Model uses one commissioned account, same-period credit, carryover, a specified noncreditable floor, and weighted pre-adjustment generation rates. The apartment, roof, read dates and actual credit eligibility can differ. |
 
-### Where time matters
+### Carrying credit from month to month
 
-Run twelve independent **physical** month models but settle them **chronologically**. At 450 kWh in each month, 2 kWp, and 0.5% local tax, the continuous 2025 range is **₱20,917.94–₱41,443.71**, against a modeled no-solar total of ₱75,004.91. July/September use central published rates. Allowing each of their loss rates to differ by up to 0.00005 peso/kWh gives an outer annual envelope of **₱20,917.94–₱41,443.73**, versus ₱41,443.71 at the published central upper end. This covers that specific coefficient uncertainty only, not customer invoice accuracy.
+The load and generation models run independently for twelve months. The bill calculation settles them in order so unused credit carries forward. At 450 kWh each month, 2 kWp and 0.5% local tax, the continuous 2025 savings range is ₱20,917.94–₱41,443.71 on a modeled no-solar bill of ₱75,004.91. July and September use the central published rates. If each month's loss rate differs by up to 0.00005 peso/kWh, the outer annual envelope is ₱20,917.94–₱41,443.73, compared with ₱41,443.71 at the published central upper end. This allowance covers only that uncertainty in the coefficient. It gives no measure of accuracy for a customer's invoice.
 
-A second, deliberately extreme, example alternates 80 and 650 kWh with a 4 kWp array. The true modeled range with carryover is **₱41,835.87–₱60,387.73**. Resetting the bank every month gives ₱28,049.33–₱47,615.22 instead. Neither ending credit nor equipment cost is included in cash saved. The difference illustrates a bookkeeping error, not an earnings opportunity. [See credit-bank graphic](artifacts/figure-03-credit-bank.png).
+In a deliberately extreme case, demand alternates between 80 and 650 kWh with a 4 kWp array. Carrying credit forward gives a modeled savings range of ₱41,835.87–₱60,387.73. Resetting the bank every month gives ₱28,049.33–₱47,615.22 instead. Cash saved excludes the ending credit balance and equipment cost. The two results differ because of how the credit is booked; they don't represent two earning opportunities. [See credit-bank graphic](artifacts/figure-03-credit-bank.png).
 
 ### Reproduce it
 
-Run from this directory. The core, cached study, and scenario CLI need only Python's standard library. The optional file below pins the analysis/figure/test environment used for this build; online source extraction is optional. On Windows use `py -3.13` where the examples say `python`.
+Run the commands from this directory. The core model, cached study and scenario CLI use only Python's standard library. The optional requirements file pins the versions used for analysis, figures and tests. You can reproduce the study without extracting sources online. On Windows use `py -3.13` wherever the examples say `python`.
 
 ```sh
 python -m solar --no-plots --out my_results
@@ -70,29 +70,28 @@ python -m solar.review_pdf --out my_figures
 python -m solar.companion --out my_figures
 ```
 
-To independently check a downloaded release, run `python tools/verify_release.py path/to/benta-ba-ang-solar-research-v1-institutional-r02.zip`. It verifies every bundled hash, extracts into a temporary directory, reruns the suite, and replays the numeric outputs without network access. The included manifest verifies packaging integrity, not the authenticity of an unsigned publisher.
+To check a downloaded release, run `python tools/verify_release.py path/to/benta-ba-ang-solar-research-v1-institutional-r02.zip`. The script verifies each bundled hash, extracts the files to a temporary directory and reruns the tests and numeric results offline. The manifest detects changes to the package. It cannot authenticate an unsigned publisher.
 
-Use a **new output directory** for independent reproduction. For a custom case, copy [examples/case.json](examples/case.json). Change total demand, system size, AC/load capacity, PR, municipal rate, starting bank, ineligible floor and consecutive periods. Supply `hourly_load: "flat"` or an array of local-clock hourly consumption instead of assuming unknown timing. Omit `grid_kwh` for continuous bounds; retain it for centavo-posted results. `mode:"hourly"` nets energy within an hour, `"fine"` allows intra-hour mismatch. The example sets `strict_tariff:true`; July/September require an explicit non-strict historical sensitivity scenario. Never provide credentials or upload a customer bill.
+For an independent reproduction, use a new output directory. To set up your own case, copy [examples/case.json](examples/case.json). Set demand, system size, AC and load capacity, performance ratio, municipal rate, opening credit balance, ineligible floor and consecutive periods. If you know the timing of demand, supply `hourly_load: "flat"` or an array of local-clock hourly consumption. Omit `grid_kwh` for continuous bounds; keep it to post amounts to centavos. Use `mode:"hourly"` to net energy within each hour. Use `"fine"` to allow a mismatch within the hour. The example sets `strict_tariff:true`; for July or September you must explicitly select a non-strict historical sensitivity scenario. Never provide credentials or upload a customer bill.
 
-**Start with the [six-page illustrated research dossier](artifacts/Benta-ba-ang-Solar-Research-Brief.pdf).**
+For a printable account of the results, read the [six-page illustrated research dossier](artifacts/Benta-ba-ang-Solar-Research-Brief.pdf).
 
-**Inspect:** [math and constructive proofs](docs/MODEL.md) · [tariff checks and primary citations](docs/TARIFFS.md) · [defense questions](docs/INTERVIEW.md) · [independent audit](docs/INDEPENDENT_QA.md) · [monthly CSV](artifacts/monthly_results.csv) · [exact fractions & chronological ledgers](artifacts/research_results.json) · [hourly endpoint certificates](artifacts/monthly_witnesses.csv) · [non-convex bill gap](artifacts/figure-02-tariff-cliff.svg).
+Supporting material: [math and constructive proofs](docs/MODEL.md) · [tariff checks and primary citations](docs/TARIFFS.md) · [defense questions](docs/INTERVIEW.md) · [independent audit](docs/INDEPENDENT_QA.md) · [monthly CSV](artifacts/monthly_results.csv) · [exact fractions & chronological ledgers](artifacts/research_results.json) · [hourly endpoint certificates](artifacts/monthly_witnesses.csv) · [non-convex bill gap](artifacts/figure-02-tariff-cliff.svg).
 
+### Independent checks and source files
 
-### Build-completion & public release scope
+The MIT License covers the original code, derivations and figures. An independent verifier read the PDFs with a different extraction engine and repeated the arithmetic without calling the original model. It checked all 300 modeled Meralco tariff fields, 180 source-example totals, 8,760 NASA timestamp/irradiance pairs, 216 DOE dated records, 17,520 hourly witness rows and 3,700,715 discrete monthly states. The verifier reproduced the same 158/180 bills to the centavo and found the same source-precision exceptions in July and September.
 
-**Verified, reproducible historical applied-math study (MIT License for original code, derivations, and figures).** An independent verifier used a different PDF extraction engine and independent arithmetic rather than calling the original model. It verified all 300 modeled Meralco tariff fields, 180 source-example totals, 8,760 NASA timestamp/irradiance pairs, 216 DOE dated records, 17,520 hourly witness rows, and 3,700,715 discrete monthly states. All **158/180** nominal centavo reproductions and both source-precision exceptions (July/September) were independently recovered.
+Read the [independent source and result audit](docs/INDEPENDENT_SOURCE_AUDIT.md) or [machine-readable audit results](artifacts/source-audit.json). The repository lists hashes for the raw Meralco PDFs without redistributing the files. See [LICENSE](LICENSE) for attribution to NASA POWER, the Philippine DOE, ERC and Meralco.
 
-Read the [independent source and result audit](docs/INDEPENDENT_SOURCE_AUDIT.md) or [machine-readable audit results](artifacts/source-audit.json). Raw Meralco PDFs are hash-referenced and **not redistributed**; see [LICENSE](LICENSE) for upstream public dataset attribution (NASA POWER, Philippine DOE, ERC, Meralco).
+Checking accuracy against household invoices would require an independent primary source for the missing July and September rate precision, permission to use actual net-metering invoices, and the read cycles for those accounts. The implementation was AI-assisted and received independent verification and human review.
 
-**Before claiming household invoice accuracy:** verify missing July/September rate precision from an independent primary source and test against permissioned net-metering customer invoices and actual utility read cycles. Implementation was AI-assisted with independent verification and human review.
+### Limits of the model
 
-### What this does not establish
-
-- This is partial identification **under a model**, not an estimated causal treatment effect or empirical share of quotes rejected. No customer quotes, meter readings or bills were used. Practical rejection rates are unknown.
-- NASA POWER is a gridded irradiance estimate, not a rooftop meter. Orientation, tilt, shading, temperature, soiling, batteries, circuit constraints, anti-export rules and outages change generation or feasible load paths. The model permits intentionally extreme, fast within-hour schedules; a real household may have much narrower bounds.
-- The PV and load examples use calendar months in Philippine time; do not equate these with an individual utility read cycle. The fixed-charge and non-lifeline model near zero imports, LGU-specific taxes, precise export rates, rounding and creditability require customer-specific evidence. Noncreditable floor = ₱0 is a transparent scenario, not a blanket ERC claim.
-- Business viability, avoided emissions, installation cost, financing, degradation, tax treatment, and monetary return are **not evaluated**. Code and original artifacts are released under the [MIT License](LICENSE); upstream datasets retain their issuers' provenance. Implementation was AI-assisted and independently audited.
+- The bounds describe the outcomes compatible with the model (partial identification). They do not estimate a causal treatment effect. Without customer quotes, meter readings or bills, the share of actual quotes the bounds would rule out remains unknown.
+- NASA POWER estimates irradiance on a grid. Actual rooftop generation and feasible load patterns depend on orientation, tilt, shade, temperature, soiling, batteries, circuit limits, export rules and outages. The model allows fast changes in demand within an hour. A real household may have much narrower bounds.
+- The PV and demand examples use calendar months in Philippine time. Check the utility's read cycle, fixed charges and non-lifeline rules near zero imports, local taxes, export rates, rounding and credit eligibility against the customer's circumstances. The example assumes a noncreditable floor of ₱0; the example makes no general claim about ERC rules.
+- The study does not evaluate business viability, avoided emissions, installation cost, financing, degradation, tax treatment or monetary return. The [MIT License](LICENSE) covers the code and original artifacts. The upstream data retain their issuers' attribution.
 
 ### Primary materials
 
