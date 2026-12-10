@@ -4,3 +4,4 @@ data/*.json -text
 artifacts/*.csv -text
 *.png binary
 *.pdf binary
+atlas/*.csv text eol=lf
