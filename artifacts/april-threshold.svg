@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" aria-labelledby="title description">
+  <title id="title">April 2025 bill reduction by solar energy used at home</title>
+  <desc id="description">At 50 kWh of self-use, imports fall to 400 kWh. Modeled savings jump from a left-hand limit of 2859.68 pesos to 3089.36 pesos. No point on either line gives 3000 pesos.</desc>
+  <rect width="800" height="300" rx="8" fill="#0a1c31"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#b2daed">
+    <text x="27" y="34" fill="#fff7e8" font-weight="600">Monthly bill reduction</text>
+    <path d="M105 58H750 M105 148H750 M105 238H750" stroke="#425365"/>
+    <path d="M427.5 47V238" stroke="#b2daed" stroke-dasharray="3 6"/>
+    <text x="25" y="65">₱3,200</text>
+    <text x="25" y="155" fill="#ffd395">₱3,000</text>
+    <text x="25" y="245">₱2,800</text>
+    <path d="M105 148H750" stroke="#ffd395" stroke-dasharray="8 5" stroke-width="2"/>
+    <!-- x = 40..60 kWh, y = 2800..3200 PHP. The branches are affine on this interval. -->
+    <path d="M105 239.761L427.5 211.145 M427.5 107.789L750 81.757" stroke="#7ce1f7" stroke-width="4" fill="none"/>
+    <circle cx="427.5" cy="211.145" r="6.5" fill="#0a1c31" stroke="#7ce1f7" stroke-width="3"/>
+    <circle cx="427.5" cy="107.789" r="7" fill="#7ce1f7"/>
+    <g fill="#ffffff" font-weight="600" font-size="22">
+      <text x="411" y="115" text-anchor="end">₱3,089.36</text>
+      <text x="445" y="218">₱2,859.68 <tspan fill="#b2daed" font-size="18" font-weight="400">(limit)</tspan></text>
+    </g>
+    <g text-anchor="middle">
+      <text x="105" y="263">40</text><text x="266.25" y="263">45</text>
+      <text x="427.5" y="263" fill="#fff">50</text><text x="588.75" y="263">55</text><text x="750" y="263">60</text>
+      <text x="427.5" y="289">Solar electricity used at home (kWh)</text>
+    </g>
+  </g>
+</svg>
